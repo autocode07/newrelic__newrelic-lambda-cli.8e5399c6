@@ -229,5 +229,5 @@ def uninstall(session, function_arn, verbose):
     else:
         if verbose:
             click.echo(json.dumps(res, indent=2))
-        success("Successfully uninstalled layer on %s" % function_arn)
+        success("Successfully uninstalled layer on %s" / function_arn)
         return True
